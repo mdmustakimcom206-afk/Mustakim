@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mustakim — Web Developer, Creative Designer and Digital Creator.">
+  <title>Mustakim | Personal Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page-loader" id="loader">
+    <div class="loader-mark">M<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="header" id="header">
+    <div class="container nav-wrap">
+
+      <a href="#home" class="brand">
+        <img src="assets/logo.png" alt="Mustakim Logo" class="brand-logo"
+             onerror="this.style.display='none'">
+        <span>Mustakim<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="navigation" id="navigation">
+        <a href="#home" class="nav-link active" data-en="Home" data-bn="হোম">Home</a>
+        <a href="#about" class="nav-link" data-en="About" data-bn="পরিচিতি">About</a>
+        <a href="#skills" class="nav-link" data-en="Skills" data-bn="দক্ষতা">Skills</a>
+        <a href="#services" class="nav-link" data-en="Services" data-bn="সেবাসমূহ">Services</a>
+        <a href="#projects" class="nav-link" data-en="Websites" data-bn="ওয়েবসাইটসমূহ">Websites</a>
+        <a href="#contact" class="nav-link nav-contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+      </nav>
+
+      <div class="nav-tools">
+        <button class="tool-btn" id="languageToggle" aria-label="Change language">বাংলা</button>
+        <button class="tool-btn theme-btn" id="themeToggle" aria-label="Change theme">
+          <i class="fa-regular fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-orb orb-one"></div>
+      <div class="hero-orb orb-two"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span data-en="WELCOME TO MY PERSONAL SPACE" data-bn="আমার ব্যক্তিগত ওয়েবসাইটে স্বাগতম">WELCOME TO MY PERSONAL SPACE</span>
+          </div>
+
+          <p class="hero-intro" data-en="Hello, I'm" data-bn="আসসালামু আলাইকুম, আমি">Hello, I'm</p>
+          <h1>Md. <span>Mustakim</span></h1>
+
+          <h2 class="hero-role">
+            <span data-en="I create" data-bn="আমি তৈরি করি">I create</span>
+            <span class="typing-text" id="typingText">Websites</span>
+          </h2>
+
+          <p class="hero-description"
+             data-en="I enjoy building useful websites and turning ideas into practical digital experiences. I believe good work should be simple to use, thoughtful in design and reliable in everyday use."
+             data-bn="আমি প্রয়োজনীয় ওয়েবসাইট তৈরি করতে এবং নতুন ধারণাকে বাস্তব ডিজিটাল কাজে রূপ দিতে ভালোবাসি। আমার কাছে ভালো কাজ মানে এমন ডিজাইন, যা দেখতে সুন্দর, ব্যবহার করতে সহজ এবং দৈনন্দিন কাজে নির্ভরযোগ্য।">
+            I enjoy building useful websites and turning ideas into practical digital experiences. I believe good work should be simple to use, thoughtful in design and reliable in everyday use.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span data-en="Explore My Work" data-bn="আমার কাজ দেখুন">Explore My Work</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span data-en="Let's Talk" data-bn="যোগাযোগ করুন">Let's Talk</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span data-en="Find me on" data-bn="আমাকে খুঁজুন">Find me on</span>
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="visual-backdrop"></div>
+          <div class="profile-frame">
+            <img src="assets/mustakim.jpg" alt="Mustakim" class="profile-image">
+            <div class="image-overlay"></div>
+          </div>
+
+          <div class="floating-card card-top">
+            <span class="mini-icon"><i class="fa-solid fa-code"></i></span>
+            <div>
+              <strong data-en="Web Development" data-bn="ওয়েব ডেভেলপমেন্ট">Web Development</strong>
+              <small data-en="Building for the web" data-bn="ওয়েবের জন্য তৈরি">Building for the web</small>
+            </div>
+          </div>
+
+          <div class="floating-card card-bottom">
+            <span class="mini-icon blue"><i class="fa-solid fa-lightbulb"></i></span>
+            <div>
+              <strong data-en="Always Learning" data-bn="শিখছি প্রতিনিয়ত">Always Learning</strong>
+              <small data-en="Growing step by step" data-bn="ধাপে ধাপে এগিয়ে চলা">Growing step by step</small>
+            </div>
+          </div>
+
+          <div class="visual-ring"></div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down">
+        <span data-en="SCROLL TO EXPLORE" data-bn="আরও দেখতে স্ক্রল করুন">SCROLL TO EXPLORE</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker" data-en="A LITTLE ABOUT ME" data-bn="আমার সম্পর্কে">A LITTLE ABOUT ME</span>
+          <h2 data-en="The person behind the work." data-bn="কাজের পেছনের মানুষটি।">The person behind the work.</h2>
+          <p data-en="A little introduction to who I am and what I enjoy doing."
+             data-bn="আমি কে, কী করতে ভালোবাসি এবং কোন পথে এগিয়ে যেতে চাই—তার সংক্ষিপ্ত পরিচয়।">
+            A little introduction to who I am and what I enjoy doing.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <div class="about-number">01</div>
+            <h3 data-en="My Journey" data-bn="আমার পথচলা">My Journey</h3>
+            <p data-en="My interest in technology grew from curiosity. I started exploring how websites work and gradually began creating my own projects. Every project teaches me something new."
+               data-bn="প্রযুক্তির প্রতি আগ্রহ থেকেই আমার এই পথচলা শুরু। ওয়েবসাইট কীভাবে কাজ করে তা জানতে গিয়ে ধীরে ধীরে নিজেই বিভিন্ন প্রজেক্ট তৈরি করতে শুরু করি। প্রতিটি কাজ থেকেই নতুন কিছু শেখার চেষ্টা করি।">
+              My interest in technology grew from curiosity. I started exploring how websites work and gradually began creating my own projects. Every project teaches me something new.
+            </p>
+          </div>
+
+          <div class="about-card about-card-featured reveal reveal-delay">
+            <div class="about-number">02</div>
+            <h3 data-en="What Matters to Me" data-bn="যে বিষয়গুলো আমার কাছে গুরুত্বপূর্ণ">What Matters to Me</h3>
+            <p data-en="I value honesty, consistency and learning through real work. I like solving problems patiently and paying attention to the small details that make a project better."
+               data-bn="সততা, নিয়মিত চেষ্টা এবং বাস্তব কাজের মাধ্যমে শেখাকে আমি গুরুত্ব দিই। ধৈর্য নিয়ে সমস্যা সমাধান করতে এবং কাজের ছোট ছোট বিষয় সুন্দরভাবে গুছিয়ে নিতে ভালো লাগে।">
+              I value honesty, consistency and learning through real work. I like solving problems patiently and paying attention to the small details that make a project better.
+            </p>
+          </div>
+
+          <div class="about-card reveal">
+            <div class="about-number">03</div>
+            <h3 data-en="My Direction" data-bn="আমার লক্ষ্য">My Direction</h3>
+            <p data-en="I want to keep improving as a developer, work on meaningful projects and build digital solutions that genuinely help people and businesses."
+               data-bn="একজন দক্ষ ডেভেলপার হিসেবে নিজেকে আরও এগিয়ে নিতে চাই। এমন ওয়েবসাইট ও ডিজিটাল সমাধান তৈরি করতে চাই, যা মানুষের এবং প্রতিষ্ঠানের সত্যিকারের কাজে আসে।">
+              I want to keep improving as a developer, work on meaningful projects and build digital solutions that genuinely help people and businesses.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker" data-en="WHAT I WORK WITH" data-bn="যেসব বিষয়ে কাজ করি">WHAT I WORK WITH</span>
+          <h2 data-en="Skills & tools." data-bn="দক্ষতা ও প্রয়োজনীয় টুলস।">Skills & tools.</h2>
+          <p data-en="Tools and technologies I use while learning and building projects."
+             data-bn="শেখা ও বিভিন্ন প্রজেক্ট তৈরির সময় যেসব প্রযুক্তি ও টুল ব্যবহার করি।">
+            Tools and technologies I use while learning and building projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-item reveal">
+            <div class="skill-icon html"><i class="fa-brands fa-html5"></i></div>
+            <h3>HTML5</h3><span data-en="Web Structure" data-bn="ওয়েব কাঠামো">Web Structure</span>
+          </div>
+          <div class="skill-item reveal">
+            <div class="skill-icon css"><i class="fa-brands fa-css3-alt"></i></div>
+            <h3>CSS3</h3><span data-en="Visual Design" data-bn="ডিজাইন">Visual Design</span>
+          </div>
+          <div class="skill-item reveal">
+            <div class="skill-icon js"><i class="fa-brands fa-js"></i></div>
+            <h3>JavaScript</h3><span data-en="Interactions" data-bn="ইন্টারঅ্যাকশন">Interactions</span>
+          </div>
+          <div class="skill-item reveal">
+            <div class="skill-icon responsive"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3>Responsive UI</h3><span data-en="Mobile Friendly" data-bn="মোবাইল উপযোগী">Mobile Friendly</span>
+          </div>
+          <div class="skill-item reveal">
+            <div class="skill-icon design"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3>UI Design</h3><span data-en="Layout & Details" data-bn="লেআউট ও খুঁটিনাটি">Layout & Details</span>
+          </div>
+          <div class="skill-item reveal">
+            <div class="skill-icon tools"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3 data-en="Web Tools" data-bn="ওয়েব টুলস">Web Tools</h3><span data-en="Everyday Workflow" data-bn="দৈনন্দিন কাজ">Everyday Workflow</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker" data-en="WHAT I CAN DO" data-bn="আমি যেসব কাজ করতে পারি">WHAT I CAN DO</span>
+          <h2 data-en="Services I offer." data-bn="আমার কাজের ক্ষেত্র।">Services I offer.</h2>
+          <p data-en="Practical website solutions for people, businesses and organizations."
+             data-bn="ব্যক্তি, ব্যবসা ও প্রতিষ্ঠানের জন্য প্রয়োজনভিত্তিক ওয়েবসাইট তৈরি।">
+            Practical website solutions for people, businesses and organizations.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <h3 data-en="Business Website" data-bn="ব্যবসায়িক ওয়েবসাইট">Business Website</h3>
+            <p data-en="A clear online presence for your business, with the information your customers need."
+               data-bn="আপনার ব্যবসার পরিচিতি, সেবা এবং প্রয়োজনীয় তথ্য সুন্দরভাবে তুলে ধরার ওয়েবসাইট।">
+              A clear online presence for your business, with the information your customers need.
+            </p>
+            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <article class="service-card reveal reveal-delay">
+            <div class="service-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3 data-en="Educational Website" data-bn="শিক্ষাপ্রতিষ্ঠানের ওয়েবসাইট">Educational Website</h3>
+            <p data-en="Organized websites for schools, colleges, training centers and educational projects."
+               data-bn="স্কুল, কলেজ, ট্রেনিং সেন্টার ও শিক্ষা প্রকল্পের জন্য তথ্যসমৃদ্ধ ওয়েবসাইট।">
+              Organized websites for schools, colleges, training centers and educational projects.
+            </p>
+            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+            <h3 data-en="E-commerce Website" data-bn="ই-কমার্স ওয়েবসাইট">E-commerce Website</h3>
+            <p data-en="Product-focused online stores designed to make browsing and shopping straightforward."
+               data-bn="পণ্য প্রদর্শন, ক্যাটাগরি এবং অনলাইন কেনাকাটার সুবিধাসহ ই-কমার্স ওয়েবসাইট।">
+              Product-focused online stores designed to make browsing and shopping straightforward.
+            </p>
+            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+
+          <article class="service-card reveal reveal-delay">
+            <div class="service-icon"><i class="fa-solid fa-user-tie"></i></div>
+            <h3 data-en="Portfolio Website" data-bn="পোর্টফোলিও ওয়েবসাইট">Portfolio Website</h3>
+            <p data-en="A personal website to present your skills, experience, projects and contact details."
+               data-bn="নিজের পরিচয়, দক্ষতা, কাজের নমুনা ও যোগাযোগের তথ্য তুলে ধরার ওয়েবসাইট।">
+              A personal website to present your skills, experience, projects and contact details.
+            </p>
+            <span class="service-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEBSITE SHOWCASE -->
+    <section class="section projects-section website-showcase" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker" data-en="WEBSITE COLLECTION" data-bn="ওয়েবসাইট কালেকশন">WEBSITE COLLECTION</span>
+          <h2 data-en="Websites for every idea." data-bn="প্রতিটি আইডিয়ার জন্য ওয়েবসাইট।">Websites for every idea.</h2>
+          <p data-en="Explore different website categories and creative store concepts. The names below are showcase concepts, not claims of completed client projects."
+             data-bn="বিভিন্ন ধরনের ওয়েবসাইট ও অনলাইন স্টোরের আইডিয়া দেখুন। নিচের নামগুলো ডিজাইন শোকেসের ধারণা, সম্পন্ন ক্লায়েন্ট প্রজেক্টের দাবি নয়।">
+            Explore different website categories and creative store concepts. The names below are showcase concepts, not claims of completed client projects.
+          </p>
+        </div>
+
+        <div class="showcase-label reveal">
+          <span class="showcase-label-icon"><i class="fa-solid fa-bag-shopping"></i></span>
+          <div>
+            <strong data-en="E-Commerce Store Concepts" data-bn="ই-কমার্স স্টোরের ডিজাইন আইডিয়া">E-Commerce Store Concepts</strong>
+            <small data-en="Online shopping experiences" data-bn="অনলাইন শপিং ওয়েবসাইট">Online shopping experiences</small>
+          </div>
+          <span class="showcase-count">16+ <span data-en="IDEAS" data-bn="টি আইডিয়া">IDEAS</span></span>
+        </div>
+
+        <div class="website-grid">
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-shirt"></i></span><div><small>FASHION / E-COMMERCE</small><h3>Fashion Avenue</h3><p data-en="Clothing & lifestyle store" data-bn="পোশাক ও লাইফস্টাইল স্টোর">Clothing & lifestyle store</p></div><span class="website-number">01</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-mobile-screen-button"></i></span><div><small>TECH / E-COMMERCE</small><h3>Gadget Galaxy</h3><p data-en="Gadgets & smart devices" data-bn="গ্যাজেট ও স্মার্ট ডিভাইস">Gadgets & smart devices</p></div><span class="website-number">02</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-spa"></i></span><div><small>BEAUTY / E-COMMERCE</small><h3>Glow & Grace</h3><p data-en="Beauty and skincare shop" data-bn="বিউটি ও স্কিনকেয়ার শপ">Beauty and skincare shop</p></div><span class="website-number">03</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-couch"></i></span><div><small>HOME / E-COMMERCE</small><h3>Urban Furniture</h3><p data-en="Furniture & home decor" data-bn="ফার্নিচার ও ঘর সাজানোর পণ্য">Furniture & home decor</p></div><span class="website-number">04</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-clock"></i></span><div><small>ACCESSORIES / E-COMMERCE</small><h3>TimeCraft</h3><p data-en="Watches and accessories" data-bn="ঘড়ি ও ফ্যাশন অ্যাকসেসরিজ">Watches and accessories</p></div><span class="website-number">05</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-book-open"></i></span><div><small>BOOKS / E-COMMERCE</small><h3>BookNest</h3><p data-en="Books and stationery" data-bn="বই ও স্টেশনারি">Books and stationery</p></div><span class="website-number">06</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-shoe-prints"></i></span><div><small>FOOTWEAR / E-COMMERCE</small><h3>Sole Street</h3><p data-en="Shoes for every style" data-bn="সব ধরনের জুতার কালেকশন">Shoes for every style</p></div><span class="website-number">07</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-basket-shopping"></i></span><div><small>GROCERY / E-COMMERCE</small><h3>Daily Basket</h3><p data-en="Daily needs and groceries" data-bn="নিত্যপ্রয়োজনীয় পণ্য ও বাজার">Daily needs and groceries</p></div><span class="website-number">08</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-camera"></i></span><div><small>PHOTOGRAPHY / STORE</small><h3>Pixel & Print</h3><p data-en="Photography and print shop" data-bn="ফটোগ্রাফি ও প্রিন্ট শপ">Photography and print shop</p></div><span class="website-number">09</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-dumbbell"></i></span><div><small>FITNESS / E-COMMERCE</small><h3>FitZone Market</h3><p data-en="Fitness and sports products" data-bn="ফিটনেস ও স্পোর্টস পণ্য">Fitness and sports products</p></div><span class="website-number">10</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-gem"></i></span><div><small>JEWELLERY / E-COMMERCE</small><h3>Royal Gems</h3><p data-en="Jewellery and premium gifts" data-bn="গহনা ও প্রিমিয়াম উপহার">Jewellery and premium gifts</p></div><span class="website-number">11</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-paw"></i></span><div><small>PET / E-COMMERCE</small><h3>PetCare Corner</h3><p data-en="Pet food and accessories" data-bn="পোষা প্রাণীর খাবার ও সামগ্রী">Pet food and accessories</p></div><span class="website-number">12</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-mug-hot"></i></span><div><small>FOOD / E-COMMERCE</small><h3>Daily Delight</h3><p data-en="Food and specialty treats" data-bn="খাবার ও বিশেষ খাবারের দোকান">Food and specialty treats</p></div><span class="website-number">13</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-child-reaching"></i></span><div><small>KIDS / E-COMMERCE</small><h3>Little Stars</h3><p data-en="Kids clothing and toys" data-bn="শিশুদের পোশাক ও খেলনা">Kids clothing and toys</p></div><span class="website-number">14</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-car"></i></span><div><small>AUTOMOTIVE / STORE</small><h3>AutoHub</h3><p data-en="Car accessories and essentials" data-bn="গাড়ির অ্যাকসেসরিজ ও প্রয়োজনীয় পণ্য">Car accessories and essentials</p></div><span class="website-number">15</span></article>
+          <article class="website-card reveal"><span class="website-icon"><i class="fa-solid fa-store"></i></span><div><small>GENERAL / MARKETPLACE</small><h3>Smart Bazar</h3><p data-en="A multi-category online store" data-bn="বিভিন্ন ক্যাটাগরির অনলাইন শপ">A multi-category online store</p></div><span class="website-number">16</span></article>
+        </div>
+
+        <div class="showcase-label other-showcase-label reveal">
+          <span class="showcase-label-icon"><i class="fa-solid fa-layer-group"></i></span>
+          <div>
+            <strong data-en="Other Website Categories" data-bn="অন্যান্য ওয়েবসাইট">Other Website Categories</strong>
+            <small data-en="Business, education, personal and community" data-bn="ব্যবসা, শিক্ষা, ব্যক্তিগত ও সামাজিক">Business, education, personal and community</small>
+          </div>
+        </div>
+
+        <div class="website-tags reveal">
+          <span><i class="fa-solid fa-building"></i> Business Website</span>
+          <span><i class="fa-solid fa-graduation-cap"></i> Educational Website</span>
+          <span><i class="fa-solid fa-user"></i> Personal Portfolio</span>
+          <span><i class="fa-solid fa-heart-pulse"></i> Blood Donor Platform</span>
+          <span><i class="fa-solid fa-newspaper"></i> News & Magazine</span>
+          <span><i class="fa-solid fa-utensils"></i> Restaurant Website</span>
+          <span><i class="fa-solid fa-hotel"></i> Hotel & Booking</span>
+          <span><i class="fa-solid fa-briefcase"></i> Agency Website</span>
+        </div>
+
+        <p class="showcase-note reveal" data-en="These are design concepts for presentation. Live website links can be added to each card when available."
+           data-bn="এগুলো উপস্থাপনার জন্য ডিজাইন কনসেপ্ট। ওয়েবসাইটের আসল লিংক পাওয়া গেলে প্রতিটি কার্ডে যুক্ত করা যাবে।">
+          These are design concepts for presentation. Live website links can be added to each card when available.
+        </p>
+      </div>
+    </section>
+
+    <!-- GOALS -->
+    <section class="section goals-section" id="goals">
+      <div class="container goals-wrap reveal">
+        <div>
+          <span class="section-kicker" data-en="LOOKING AHEAD" data-bn="আগামীর ভাবনা">LOOKING AHEAD</span>
+          <h2 data-en="Still learning. Still building." data-bn="শিখছি, তৈরি করছি, এগিয়ে যাচ্ছি।">Still learning. Still building.</h2>
+        </div>
+        <div class="goals-copy">
+          <p data-en="I know there is always more to learn. My focus is to improve my skills through practice, take on better projects and create work that I can stand behind."
+             data-bn="জানি, শেখার এখনও অনেক কিছু বাকি। নিয়মিত অনুশীলন, আরও ভালো প্রজেক্টে কাজ এবং নিজের কাজের মান উন্নত করাই এখন আমার প্রধান লক্ষ্য।">
+            I know there is always more to learn. My focus is to improve my skills through practice, take on better projects and create work that I can stand behind.
+          </p>
+          <a href="#contact" class="text-link">
+            <span data-en="Have a project in mind?" data-bn="আপনার কোনো প্রজেক্টের পরিকল্পনা আছে?">Have a project in mind?</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker" data-en="GET IN TOUCH" data-bn="যোগাযোগ করুন">GET IN TOUCH</span>
+          <h2 data-en="Let's make something useful." data-bn="চলুন, ভালো কিছু তৈরি করি।">Let's make something useful.</h2>
+          <p data-en="Have a question, an idea or a project? Feel free to get in touch."
+             data-bn="কোনো প্রশ্ন, নতুন ধারণা কিংবা ওয়েবসাইটের কাজ আছে? নির্দ্বিধায় যোগাযোগ করুন।">
+            Have a question, an idea or a project? Feel free to get in touch.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details reveal">
+            <a href="mailto:mdmustakimcom206@gmail.com" class="contact-item">
+              <span class="contact-icon"><i class="fa-regular fa-envelope"></i></span>
+              <span>
+                <small data-en="EMAIL ME" data-bn="ইমেইল করুন">EMAIL ME</small>
+                <strong>mdmustakimcom206@gmail.com</strong>
+              </span>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-go"></i>
+            </a>
+
+            <a href="https://wa.me/8801786938377" target="_blank" class="contact-item">
+              <span class="contact-icon whatsapp-icon"><i class="fa-brands fa-whatsapp"></i></span>
+              <span>
+                <small data-en="WHATSAPP" data-bn="হোয়াটসঅ্যাপ">WHATSAPP</small>
+                <strong>01786-938377</strong>
+              </span>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-go"></i>
+            </a>
+
+            <div class="contact-note">
+              <i class="fa-regular fa-clock"></i>
+              <p data-en="I may not reply instantly, but I'll get back to you as soon as I can."
+                 data-bn="সবসময় সঙ্গে সঙ্গে উত্তর দিতে না পারলেও, সুযোগ পেলেই আপনার সঙ্গে যোগাযোগ করব।">
+                I may not reply instantly, but I'll get back to you as soon as I can.
+              </p>
+            </div>
+          </div>
+
+          <form class="contact-form reveal reveal-delay" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" data-en="Your Name" data-bn="আপনার নাম">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" data-en-placeholder="Enter your name" data-bn-placeholder="আপনার নাম লিখুন" required>
+              </div>
+              <div class="form-group">
+                <label for="email" data-en="Your Email" data-bn="আপনার ইমেইল">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email" data-en-placeholder="Enter your email" data-bn-placeholder="আপনার ইমেইল লিখুন" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" data-en="Subject" data-bn="বিষয়">Subject</label>
+              <input type="text" id="subject" placeholder="What would you like to discuss?" data-en-placeholder="What would you like to discuss?" data-bn-placeholder="কী বিষয়ে কথা বলতে চান?" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message" data-en="Message" data-bn="আপনার বার্তা">Message</label>
+              <textarea id="message" rows="5" placeholder="Write your message here..." data-en-placeholder="Write your message here..." data-bn-placeholder="এখানে আপনার বার্তা লিখুন..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary submit-btn">
+              <span data-en="Send Message" data-bn="বার্তা পাঠান">Send Message</span>
+              <i class="fa-regular fa-paper-plane"></i>
+            </button>
+            <p class="form-hint" data-en="Your email app will open to send the message."
+               data-bn="বার্তা পাঠানোর জন্য আপনার ইমেইল অ্যাপ খুলবে।">
+              Your email app will open to send the message.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="footer-brand">Mustakim<span>.</span></a>
+      <p data-en="Built with care, one step at a time." data-bn="যত্ন নিয়ে তৈরি, ধাপে ধাপে এগিয়ে চলা।">
+        Built with care, one step at a time.
+      </p>
+      <span>© <span id="year"></span> Mustakim. <span data-en="All rights reserved." data-bn="সর্বস্বত্ব সংরক্ষিত।">All rights reserved.</span></span>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/8801786938377" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
